@@ -209,17 +209,23 @@ body::before {
   color: var(--text);
 }
 
-.card a span {
+.card a span:not(.icon) {
   color: var(--text-soft);
 }
 
-/* アイコン（画像）*/
-.icon {
-  flex: 0 0 46px;
-  width: 46px;
-  height: 46px;
+/* リンクアイコン（Google Fonts / Material Symbols）*/
+.material-symbols-outlined.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  font-size: 44px;
+  line-height: 1;
+  color: var(--accent);
+  background: var(--accent-soft);
   border-radius: 12px;
-  object-fit: cover;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 40;
 }
 
 /* テキスト（タイトル＋説明）*/
